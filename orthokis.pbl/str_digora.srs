@@ -1,0 +1,6 @@
+﻿global type str_digora from structure
+	string		nom
+	string		numero
+	string		sexe
+end type
+

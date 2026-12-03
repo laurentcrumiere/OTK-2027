@@ -1,0 +1,5 @@
+﻿global type size from structure
+	long		cx
+	long		cy
+end type
+

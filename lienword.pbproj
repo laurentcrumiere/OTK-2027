@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="lienword"/>
+  <Libraries AppEntry="lienword.pbl">
+    <Library Path="lienword.pbl"/>
+    <Library Path="orthokis.pbd"/>
+    <Library Path="agenda.pbd"/>
+    <Library Path="clinique.pbd"/>
+    <Library Path="clinique_perso.pbd"/>
+    <Library Path="cti.pbd"/>
+    <Library Path="editions.pbd"/>
+    <Library Path="expl_media.pbd"/>
+    <Library Path="gestionstock.pbd"/>
+    <Library Path="odrade.pbd"/>
+    <Library Path="rendez.pbd"/>
+    <Library Path="mdi_patient.pbd"/>
+    <Library Path="ihm.pbd"/>
+    <Library Path="pda.pbd"/>
+    <Library Path="advguicontrols.pbd"/>
+    <Library Path="advguiobjects.pbd"/>
+    <Library Path="advguithemes.pbd"/>
+    <Library Path="pbdom250.pbd"/>
+    <Library Path="advguibase.pbl"/>
+    <Library Path="advguicharts.pbd"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="lienword.pbl" Name="lienword"/>
+  </Deployings>
+</Project>

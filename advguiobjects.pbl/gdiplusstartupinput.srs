@@ -1,0 +1,7 @@
+﻿global type gdiplusstartupinput from structure
+	long		gdiplusversion
+	long		debugeventcallback
+	long		suppressbackgroundthread
+	long		suppressexternalcodecs
+end type
+

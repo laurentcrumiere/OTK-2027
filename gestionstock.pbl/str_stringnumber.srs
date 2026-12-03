@@ -1,0 +1,5 @@
+﻿global type str_stringnumber from structure
+	string		code
+	double		nb_code
+end type
+

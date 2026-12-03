@@ -1,0 +1,8 @@
+﻿//objectcomments Data from GetMonitorInfo.
+global type tagmonitorinfo from structure
+	long		cbsize
+	rect		rcmonitor
+	rect		rcwork
+	long		dwflags
+end type
+

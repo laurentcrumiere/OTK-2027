@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Solution>
+  <Projects Default="orthokis.pbproj">
+    <Project Path="orthokis.pbproj"/>
+    <Project Path="Borne\borne.pbproj"/>
+    <Project Path="Salle_attente\salle_attente.pbproj"/>
+    <Project Path="Maj50\maj50.pbproj"/>
+    <Project Path="envoi_medicalviewer_erasme.pbproj"/>
+    <Project Path="envoi_soins_erasme.pbproj"/>
+    <Project Path="importmyray.pbproj"/>
+    <Project Path="launcherorthokis.pbproj"/>
+    <Project Path="lienword.pbproj"/>
+    <Project Path="signature.pbproj"/>
+  </Projects>
+</Solution>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="maj_60_50"/>
+  <Libraries AppEntry="maj50.pbl">
+    <Library Path="maj50.pbl"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="maj50.pbl" Name="p_maj_60_50_exe"/>
+  </Deployings>
+</Project>

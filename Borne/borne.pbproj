@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="borne"/>
+  <Libraries AppEntry="borne.pbl">
+    <Library Path="borne.pbl"/>
+    <Library Path="borne_commun.pbl"/>
+    <Library Path="advguicontrols.pbl"/>
+    <Library Path="advguiobjects.pbl"/>
+    <Library Path="advguithemes.pbd"/>
+    <Library Path="advguibase.pbl"/>
+    <Library Path="..\ihm.pbd"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="borne.pbl" Name="p_borne"/>
+  </Deployings>
+</Project>

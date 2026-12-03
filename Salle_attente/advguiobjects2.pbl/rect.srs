@@ -1,0 +1,7 @@
+﻿global type rect from structure
+	long		left
+	long		top
+	long		right
+	long		bottom
+end type
+

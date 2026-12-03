@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="importmyray"/>
+  <Libraries AppEntry="importmyray.pbl">
+    <Library Path="importmyray.pbl"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="importmyray.pbl" Name="p_importmyray"/>
+  </Deployings>
+</Project>

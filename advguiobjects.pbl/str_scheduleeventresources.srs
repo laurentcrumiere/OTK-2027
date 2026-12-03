@@ -1,0 +1,7 @@
+﻿global type str_scheduleeventresources from structure
+	long		resourceid
+	string		resourcename
+	integer		resourceheight
+	boolean		resourcegroup
+end type
+

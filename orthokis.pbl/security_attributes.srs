@@ -1,0 +1,6 @@
+﻿global type security_attributes from structure
+	long		nlength
+	long		lpsecuritydescriptor
+	boolean		binherithandle
+end type
+

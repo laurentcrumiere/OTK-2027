@@ -1,0 +1,7 @@
+﻿global type struct_rte from structure
+	string		nom_dw
+	string		chemin
+	string		nom_menu
+	string		titre
+end type
+

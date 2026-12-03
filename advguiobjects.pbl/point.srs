@@ -1,0 +1,5 @@
+﻿global type point from structure
+	long		px
+	long		py
+end type
+

@@ -1,0 +1,4 @@
+﻿global type str_pbus_menuitemchild from structure
+	str_pbus_menuitem		Items[]
+end type
+

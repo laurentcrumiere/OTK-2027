@@ -1,0 +1,2 @@
+PBAutoBuild250.exe /pbc /d "C:\Power\V2027\orthokis.pbt" /o "C:\Power\V2027\orthokis.exe" /r "C:\Power\V2027\orthokis.pbr" /w n /f /m n /x 32 /bg y /p "Orthokis 2027" /cp "DentalSoft" /de "Orthokis 2027 - Gestion de Cabinet d'Orthodontie" /cr "(c) DentalSoft 1987-2027" /v "2027" /vn "2027.0.0.0" /fv "37" /fvn "2027.0.0.0" /ge 0 /pd yyyyyyyyyyyyyyyyyny /rt 25.1.0.6464
+pause

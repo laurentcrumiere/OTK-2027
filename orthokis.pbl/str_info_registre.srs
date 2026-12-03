@@ -1,0 +1,4 @@
+﻿global type str_info_registre from structure
+	string		rep_temp
+end type
+

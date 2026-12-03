@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="envoi_soins_erasme"/>
+  <Libraries AppEntry="envoi_soins_erasme.pbl">
+    <Library Path="envoi_soins_erasme.pbl"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="orthokis.pbl" Name="orthokis"/>
+  </Deployings>
+</Project>

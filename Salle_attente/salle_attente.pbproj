@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="salle_attente"/>
+  <Libraries AppEntry="salle_attente.pbl">
+    <Library Path="salle_attente.pbl"/>
+    <Library Path="..\orthokis.pbd"/>
+    <Library Path="..\agenda.pbd"/>
+    <Library Path="..\clinique.pbd"/>
+    <Library Path="..\clinique_perso.pbd"/>
+    <Library Path="..\cti.pbd"/>
+    <Library Path="..\editions.pbd"/>
+    <Library Path="..\expl_media.pbd"/>
+    <Library Path="..\gestionstock.pbd"/>
+    <Library Path="..\rendez.pbd"/>
+    <Library Path="..\mdi_patient.pbd"/>
+    <Library Path="..\ihm.pbd"/>
+    <Library Path="..\pda.pbd"/>
+    <Library Path="..\odrade.pbd"/>
+    <Library Path="advguicontrols2.pbd"/>
+    <Library Path="advguiobjects2.pbd"/>
+    <Library Path="advguithemes2.pbd"/>
+    <Library Path="advguicharts2.pbd"/>
+    <Library Path="advguibase2.pbl"/>
+    <Library Path="..\pbdom250.pbd"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="salle_attente.pbl" Name="p_salle_attente_exe"/>
+  </Deployings>
+</Project>

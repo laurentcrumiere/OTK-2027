@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="orthokis"/>
+  <Libraries AppEntry="orthokis.pbl">
+    <Library Path="orthokis.pbl"/>
+    <Library Path="agenda.pbl"/>
+    <Library Path="clinique.pbl"/>
+    <Library Path="clinique_perso.pbd"/>
+    <Library Path="cti.pbl"/>
+    <Library Path="editions.pbl"/>
+    <Library Path="expl_media.pbl"/>
+    <Library Path="gestionstock.pbl"/>
+    <Library Path="rendez.pbl"/>
+    <Library Path="mdi_patient.pbl"/>
+    <Library Path="ihm.pbl"/>
+    <Library Path="pda.pbl"/>
+    <Library Path="odrade.pbl"/>
+    <Library Path="advguicontrols.pbd"/>
+    <Library Path="advguiobjects.pbd"/>
+    <Library Path="advguithemes.pbd"/>
+    <Library Path="advguicharts.pbd"/>
+    <Library Path="advguibase.pbl"/>
+    <Library Path="pbdom250.pbd"/>
+  </Libraries>
+  <Deployings>
+    <Deploying Deploy="1" Library="orthokis.pbl" Name="orthokis"/>
+  </Deployings>
+</Project>
