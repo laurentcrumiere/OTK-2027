@@ -2010,7 +2010,7 @@ end event
 event close;
 Trace( "APPLICATION - Close" )
  
-
+ 
 if not isnull(h) then  
 	h.logout( ) 
 end if
