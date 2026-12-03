@@ -60,4 +60,5 @@ _BackupFiles/
 # PBD tiers nécessaires à la compilation (pas de sources)
 !advgui*.pbd
 !pbdom250.pbd
-# Pour versionner clinique_perso.pbd (138 Mo, stocké via Git LFS) : ajouter !clinique_perso.pbd
+# clinique_perso.pbd : chargé tel quel par les projets (aucun ne le compile), stocké via Git LFS
+!clinique_perso.pbd
